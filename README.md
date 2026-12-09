@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="robot_ai.png" width="100%" alt="AI and Robotics Banner">
+</p>
 # Hi, I'm Irene Muia 👋
 
 ### Head of Data & Machine Learning | AI & ML Engineer
