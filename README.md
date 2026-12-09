@@ -23,16 +23,31 @@ insights and intelligent applications.
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+
+### MLOps & Model Deployment
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 
 ### Data Engineering & Cloud
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+
 ### Analytics & Visualization
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white)
+![Domo](https://img.shields.io/badge/Domo-8A2BE2?style=for-the-badge&logo=domo&logoColor=white)
 
 ## 🚀 Featured Projects
 
@@ -58,13 +73,14 @@ dashboards for business decision-making.
 
 ## 📊 GitHub Statistics
 
+
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF"
+    src="https://github-stats-extended.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
     height="165"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
     height="165"
   />
 </p>
