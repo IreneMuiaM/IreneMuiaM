@@ -1,7 +1,6 @@
 <p align="center">
   <img src="robot_ai.png" width="100%" alt="AI and Robotics Banner">
 </p>
-# Hi, I'm Irene Muia 👋
 
 ### Head of Data & Machine Learning | AI & ML Engineer
 
@@ -79,6 +78,7 @@ dashboards for business decision-making.
     src="https://github-stats-extended.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
     height="165"
   />
+  
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
     height="165"
