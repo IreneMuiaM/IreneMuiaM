@@ -57,12 +57,12 @@ dashboards for business decision-making.
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF"
     height="165"
   />
-
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight"
     height="165"
   />
 </p>
+
