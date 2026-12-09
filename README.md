@@ -70,25 +70,4 @@ natural language processing and LLM applications.
 Data pipelines, reporting automation and interactive
 dashboards for business decision-making.
 
-## 📊 GitHub Statistics
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img
-        src="https://github-stats-extended.vercel.app/api?username=IreneMuiaM&show_icons=true&theme=tokyonight&icon_color=58A6FF&title_color=58A6FF&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
-        width="100%"
-        alt="GitHub Statistics"
-      />
-    </td>
-    <td width="50%" align="center">
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=IreneMuiaM&layout=compact&theme=tokyonight&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
-        width="100%"
-        alt="Top Languages"
-      />
-    </td>
-  </tr>
-</table>
-
 
